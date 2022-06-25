@@ -24,9 +24,9 @@ What follows is the contents of the kinetic_opal_shovel.json file, found in \min
   ]
 }
 ```
-The `"gem"` field corresponds to the items that are listed as enchanting gems in the `gems.json` items tag file.
+The `"gem"` field corresponds to the items that are listed as enchanting gems in the `gems.json` items tag file. These are the 'ingredients' used to make the `"result`" item in conjunction with the `"catalyst"`.
 
-The `"catalyst"` field corresponds to the items that are listed as acceptable 'output' items in the `catalysts.json` items tag file that are to be consumed and transformed into the `"result`" item. By default, these are Minecraft's diamond tools, but you can add any other tools from both Minecraft and other mods to this list if you so wish.
+The `"catalyst"` field corresponds to the items listed in the `catalysts.json` items tag file that are to be consumed and transformed into the `"result`" item. By default, these are Minecraft's diamond tools, but you can add any other tools from both Minecraft and other mods to this list if you so wish.
 
 The `"enchantments"` field lists what enchantments the forging process yields. The `"lvl"` field dictates what level the enchantment is (This field still applies even if the enchantment only has a single level.)
 
