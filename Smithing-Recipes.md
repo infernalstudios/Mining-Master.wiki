@@ -1,5 +1,6 @@
-What follows is the contents of the air_malachite_smithing.json file, found in \miningmaster\recipes\smithing:
-```{
+What follows is the contents of the `air_malachite_smithing.json` file, found in `data/miningmaster/recipes/smithing`:
+```
+{
   "type": "miningmaster:gem_smithing_recipe",
   "blacklist": {
     "tag": "miningmaster:gem_enchanting_blacklist"
