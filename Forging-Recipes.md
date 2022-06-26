@@ -1,5 +1,6 @@
-What follows is the contents of the kinetic_opal_shovel.json file, found in \miningmaster\recipes\forging:
-```{
+What follows is the contents of the `kinetic_opal_shovel.json` file, found in `data/miningmaster/recipes/forging`:
+```json
+{
   "type": "miningmaster:forging_recipe",
   "gems": [
     {
